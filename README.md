@@ -1,6 +1,6 @@
 # 👋 Hi, I'm M1nhDuke!
 
-> **"a fluffy half scientist, half engineer from Vietnam, love problems, mathematics, and music"**
+> **"a fluffy research engineer from Hanoi, Vietnam, currently in Montpellier, France, love problems, mathematics, and music"**
 
 ---
 
