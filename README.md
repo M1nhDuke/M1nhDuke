@@ -24,20 +24,6 @@
 
 ---
 
-## 🏅 Interests
-
-- Sports: football (my idol is CR7), basketball (I play center and I built like Shaquille O'Neal)
-- Gambling (I'm not addicted, don't worry) 🎲
-- Teaching & mentoring 👨‍🏫
-
----
-
-## 🚀 Projects
-
-*No public projects yet – stay tuned for future releases!*
-
----
-
 ## 🌐 Connect with Me
 
 <!-- Add your social links here (LinkedIn, Twitter, Personal Website, etc.) -->
